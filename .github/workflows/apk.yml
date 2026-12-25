@@ -14,7 +14,7 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.9'
-      - run: unzip JRMovies.zip
+      - run: unzip "JRMovies (2) (1).zip"
       - run: gradle -p JRMovies assembleDebug
       - run: gh release create v${{ github.run_number }} JRMovies/app/build/outputs/apk/debug/app-debug.apk
         env:
